@@ -1,0 +1,36 @@
+<Window x:Class="WpfApp1.AboutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="About - Mic &amp; Cam Indicator"
+        Width="380"
+        SizeToContent="Height"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F7"
+        Foreground="#1A1A1F">
+    <Grid Margin="18">
+        <Border Background="#FFFFFF" BorderBrush="#E2E2E8" BorderThickness="1" CornerRadius="8" Padding="16">
+            <StackPanel>
+                <TextBlock Text="Mic &amp; Cam Indicator" FontSize="17" FontWeight="Bold" Foreground="#1A1A1F"/>
+                <TextBlock Text="Version 1.0.0" FontSize="12" Foreground="#666677" Margin="0,2,0,12"/>
+
+                <TextBlock Text="Features" FontSize="13" FontWeight="SemiBold" Foreground="#333344" Margin="0,0,0,6"/>
+                <StackPanel>
+                    <TextBlock Text="• Live Camera &amp; Microphone usage detection" FontSize="12.5" Foreground="#444455" Margin="0,0,0,3"/>
+                    <TextBlock Text="• System tray icon with colors &amp; shape indication" FontSize="12.5" Foreground="#444455" Margin="0,0,0,3"/>
+                    <TextBlock Text="• On-screen alert" FontSize="12.5" Foreground="#444455" Margin="0,0,0,3"/>
+                    <TextBlock Text="• Upto 365-day usage data history" FontSize="12.5" Foreground="#444455"/>
+                </StackPanel>
+
+                <Separator Margin="0,12" Background="#E2E2E8"/>
+
+                <TextBlock Text="akashhalder45@gmail.com" FontSize="12.5" TextAlignment="Center" Foreground="#555566" Margin="0,2,0,12"/>
+
+                <Button Content="Close" HorizontalAlignment="Right" Padding="14,5"
+                        Background="#F0F0F5" Foreground="#1A1A1F" BorderBrush="#DCDCE4"
+                        Cursor="Hand" Click="Close_Click"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
+
