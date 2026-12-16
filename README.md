@@ -20,7 +20,7 @@ A lightweight Windows desktop utility that indicates whenever any app uses your 
 
 ## Usage
 
-1. Download `MicAndCamIndicator_V1.0.exe`.
+1. Download `Download/MicAndCamIndicator_V1.0.exe`.
 2. Double-click to run—it will sit in your system tray.
 3. Click the tray icon to open settings, customize the indicator, or view your camera/mic usage history.
 
