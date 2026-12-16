@@ -35,7 +35,10 @@ A lightweight Windows desktop utility that indicates whenever any app uses your 
 
 
 
-Uploading Recording_12_16_2026_9_09_29_PM (1).mp4…
+
+https://github.com/user-attachments/assets/4571e61d-b941-402e-a65f-3ea4d7fcb5c6
+
+
 
 
 
